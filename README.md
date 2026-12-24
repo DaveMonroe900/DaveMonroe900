@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hello world, I'm DaveMonroe900 👋
 
-<!--
-**DaveMonroe900/DaveMonroe900** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Embedded systems developer · native Dutch, learning Japanese
 
-Here are some ideas to get you started:
+> Good evening! DevOps engineer • skiing & sci-fi movies • TypeScript & Next.js • learning Polish & Greek 📝
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech I use
+
+- Dart
+- TypeScript, React & Node.js
+- Rust & Linux
+- Java
+- Go & Docker
+- Scala
+
+### Spoken languages
+
+- Speaks Croatian, Greek & a bit of Serbian
+
+### Beyond code
+
+- Enjoys calligraphy and baking
+- Will happily debate editor themes
+
+### Who am I
+
+- ⚡ Big on yoga
+- 🎯 Interested in CSS and developer tooling
+- 🔭 Currently building a game prototype
+- 🗣️ Native Lithuanian, fluent Finnish
+
+### Things I'm into
+
+- CSS
+- developer tooling
+
+### Currently
+
+- 📚 Learning Rust and OCaml
+- 📍 Around Christchurch New Zealand
+- 🔨 Building a weekend experiment
+
+_Happy coding!_
+
+---
+
+_The best way to predict the future is to invent it. — Alan Kay_
